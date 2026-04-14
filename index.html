@@ -1,0 +1,87 @@
+<DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jolly Rancher Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(to right, #ff4e50, #f9d423);
+      color: white;
+      margin: 0;
+    }
+
+    header {
+      padding: 20px;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .container {
+      margin-top: 50px;
+    }
+    .product {
+      background: white;
+      color: black;
+      padding: 20px;
+      border-radius: 15px;
+      display: inline-block;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .product img {
+      width: 200px;
+      border-radius: 10px;
+    }
+
+    .price {
+      font-size: 1.5rem;
+      margin: 10px 0;
+    }
+    button {
+      background: #ff4e50;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff2e30;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 10px;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  🍬 Jolly Rancher Store 🍬
+</header>
+
+<div class="container">
+  <div class="product">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Jolly_Ranchers.jpg" alt="Jolly Ranchers">
+    <h2>Jolly Ranchers Pack</h2>
+    <p class="price">$1.00</p>
+    <button onclick="buyNow()">Buy Now</button>
+  </div>
+</div>
+<footer>
+  © 2026 Jolly Rancher Shop
+</footer>
+
+<script>
+  function buyNow() {
+    alert("Thanks for your purchase! (This is a demo)");
+  }
+</script>
+
+</body>
+</html>
